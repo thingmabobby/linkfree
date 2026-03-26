@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap");
+
+.public-page.theme-minimal {
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-display: "DM Sans", system-ui, sans-serif;
+  --bg: #f8f7f4;
+  --text: #1a1a1a;
+  --muted: #5c5c5c;
+  --radius: 0.875rem;
+  --focus: #2563eb;
+  --link-text: #111;
+  --link-bg: #fff;
+  --link-bg-hover: #fff;
+  --link-border: #e8e6e1;
+  --link-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --link-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+}

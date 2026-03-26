@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap");
+
+.public-page.theme-midnight {
+  --font-body: "Outfit", system-ui, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --bg: radial-gradient(120% 80% at 50% 0%, #1e293b 0%, #0f172a 45%, #020617 100%);
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --radius: 1rem;
+  --focus: #38bdf8;
+  --link-text: #f8fafc;
+  --link-bg: rgba(255, 255, 255, 0.06);
+  --link-bg-hover: rgba(255, 255, 255, 0.12);
+  --link-border: rgba(255, 255, 255, 0.12);
+  --link-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --link-shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.45);
+}

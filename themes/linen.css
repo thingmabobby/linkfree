@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Figtree:wght@400;600;700&display=swap");
+
+/* Warm editorial surface + teal accent (kit-style clarity, different mood than Forest) */
+.public-page.theme-linen {
+  --font-body: "Figtree", system-ui, sans-serif;
+  --font-display: "Literata", Georgia, serif;
+  --bg: #faf8f5;
+  --text: #1c1917;
+  --muted: #57534e;
+  --radius: 0.5rem;
+  --focus: #0d9488;
+  --link-text: #fff;
+  --link-bg: #0f766e;
+  --link-bg-hover: #0d9488;
+  --link-border: #115e59;
+  --link-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
+  --link-shadow-hover: 0 8px 24px rgba(13, 148, 136, 0.35);
+}

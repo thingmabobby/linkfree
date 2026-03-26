@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+.public-page.theme-forest {
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --bg: linear-gradient(180deg, #ecfdf5 0%, #d1fae5 35%, #a7f3d0 100%);
+  --text: #064e3b;
+  --muted: #047857;
+  --radius: 0.5rem;
+  --focus: #b45309;
+  --link-text: #fff;
+  --link-bg: #059669;
+  --link-bg-hover: #047857;
+  --link-border: #047857;
+  --link-shadow: 0 2px 8px rgba(5, 150, 105, 0.35);
+  --link-shadow-hover: 0 8px 28px rgba(4, 120, 87, 0.45);
+}

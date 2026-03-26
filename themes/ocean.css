@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap");
+
+.public-page.theme-ocean {
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-display: "Manrope", system-ui, sans-serif;
+  --bg: linear-gradient(165deg, #0c4a6e 0%, #0369a1 40%, #0e7490 100%);
+  --text: #ecfeff;
+  --muted: #a5f3fc;
+  --radius: 999px;
+  --focus: #fef08a;
+  --link-text: #0c4a6e;
+  --link-bg: #f0fdfa;
+  --link-bg-hover: #fff;
+  --link-border: transparent;
+  --link-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  --link-shadow-hover: 0 10px 36px rgba(0, 0, 0, 0.28);
+}

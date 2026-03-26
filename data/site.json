@@ -1,0 +1,44 @@
+{
+    "title": "Overdose Prevention Centers",
+    "description": "blah blah blah",
+    "theme": "forest",
+    "custom": {
+        "bg": "",
+        "heading_color": "",
+        "description_color": "",
+        "link_text": "",
+        "link_bg": "",
+        "link_border": "",
+        "heading_font": "",
+        "description_font": "",
+        "link_font": "",
+        "button_shape": "",
+        "button_depth": ""
+    },
+    "links": [
+        {
+            "label": "State Senate Proposal",
+            "url": "https://malegislature.gov/Bills/194/SD2483"
+        },
+        {
+            "label": "State House Proposal",
+            "url": "https://malegislature.gov/Bills/194/HD4212"
+        },
+        {
+            "label": "Learn More",
+            "url": "https://ma4opc.org/about-the-legislation/"
+        },
+        {
+            "label": "Contact Your Legislator to Support of the Legislation",
+            "url": "https://actionnetwork.org/letters/ma4opc-support-jan26?clear_id=true"
+        },
+        {
+            "label": "Success Stories",
+            "url": "https://onpointnyc.org/testimony-submitted-by-onpoint-nyc-to-the-new-york-state-opioid-settlement-fund-advisory-board/"
+        },
+        {
+            "label": "Survey",
+            "url": "https://google.com"
+        }
+    ]
+}
